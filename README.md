@@ -38,6 +38,7 @@ CodeAlpha_Calculator/
 3. Open "Calculator.html" in your web browser.
 4. Start calculating!
 
+
 🎯 Project Purpose
 
 This project was developed as part of my Frontend Development learning journey and internship task. It helped me improve my practical knowledge of HTML, CSS, JavaScript, DOM manipulation, and event handling.
@@ -51,3 +52,7 @@ BCA Computer Application
 ---
 
 ⭐ Thank you for visiting my project!
+
+## 📸 Project Preview
+
+![Nova Calculator](Nova_Calculator.png)
